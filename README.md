@@ -116,3 +116,7 @@ YAM Sarath, VET Savoeun, TUOT Sovannary, SAING Hay and HUOY Vannareth. dVHI-Camb
 ## Authors
 
 Department of Geography and Land Management, Royal University of Phnom Penh, Cambodia.
+
+## Licence
+
+Text, figures and map outputs are licensed under [CC BY 4.0](LICENSE). Basemap imagery in the app screenshots is from Google and remains subject to Google's terms. Survey results are shown only as totals for all households.
